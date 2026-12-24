@@ -1,0 +1,8 @@
+# Game ROMs and anything extracted from them. Never commit these.
+*.z64
+*.n64
+*.v64
+*.o2r
+*.otr
+
+.DS_Store

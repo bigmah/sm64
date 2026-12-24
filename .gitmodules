@@ -1,0 +1,4 @@
+[submodule "Ghostship"]
+	path = Ghostship
+	url = https://github.com/bigmah/Ghostship.git
+	branch = main
